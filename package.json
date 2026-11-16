@@ -1,0 +1,26 @@
+{
+  "name": "@dunes/commercial-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180 --strictPort",
+    "dev:embed": "BASE_PATH=/commercial/ vite --host 127.0.0.1 --port 5180 --strictPort",
+    "build": "vite build",
+    "build:embed": "BASE_PATH=/commercial/ vite build --outDir ../core/web/public/commercial --emptyOutDir",
+    "preview": "vite preview --host 127.0.0.1 --port 4180 --strictPort"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
