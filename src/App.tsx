@@ -18,65 +18,23 @@ const heroSlides: HeroSlide[] = [
   {
     id: "fashion-runway",
     eyebrow: "DUNES · DÉFILÉ DE MODE",
-    video: "https://videos.pexels.com/video-files/34366735/14559091_3840_2160_60fps.mp4",
-    poster: "https://images.pexels.com/videos/34366735/pexels-photo-34366735.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    source: "https://www.pexels.com/video/traditional-fashion-show-on-vibrant-stage-34366735/"
-  },
-  {
-    id: "fashion-parade",
-    eyebrow: "DUNES · MODE EN PLEIN AIR",
-    video: "https://videos.pexels.com/video-files/37892126/16076888_1080_1920_30fps.mp4",
-    poster: "https://images.pexels.com/videos/37892126/pexels-photo-37892126.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    source: "https://www.pexels.com/video/colorful-traditional-fashion-parade-outdoors-37892126/"
-  },
-  {
-    id: "fashion-gown",
-    eyebrow: "DUNES · CRÉATIONS & TALENTS",
-    video: "https://videos.pexels.com/video-files/34730069/14722276_2160_3840_60fps.mp4",
-    poster: "https://images.pexels.com/videos/34730069/pexels-photo-34730069.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    source: "https://www.pexels.com/video/elegant-fashion-show-featuring-lavish-gown-34730069/"
+    video: "https://videos.pexels.com/video-files/9512045/9512045-uhd_2732_1440_25fps.mp4",
+    poster: "https://images.pexels.com/videos/9512045/pexels-photo-9512045.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    source: "https://www.pexels.com/video/a-woman-walking-down-the-runway-9512045/"
   },
   {
     id: "basketball-game",
     eyebrow: "DUNES · BASKETBALL",
-    video: "https://videos.pexels.com/video-files/5390845/5390845-uhd_4096_2160_30fps.mp4",
-    poster: "https://images.pexels.com/videos/5390845/pexels-photo-5390845.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    source: "https://www.pexels.com/video/men-playing-basketball-5390845/"
-  },
-  {
-    id: "basketball-youth",
-    eyebrow: "DUNES · JEU & COLLECTIF",
-    video: "https://videos.pexels.com/video-files/36024128/15276686_1920_1080_24fps.mp4",
-    poster: "https://images.pexels.com/videos/5390845/pexels-photo-5390845.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    source: "https://www.pexels.com/video/youth-basketball-game-on-outdoor-court-36024128/"
-  },
-  {
-    id: "fitness-training",
-    eyebrow: "DUNES FITNESS · ENTRAÎNEMENT",
-    video: "https://videos.pexels.com/video-files/6455074/6455074-uhd_2160_3840_24fps.mp4",
-    poster: "https://images.pexels.com/videos/6455074/pexels-photo-6455074.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    source: "https://www.pexels.com/video/two-people-working-out-6455074/"
-  },
-  {
-    id: "business-networking",
-    eyebrow: "DUNES AFTERWORK · RENCONTRES",
-    video: "https://videos.pexels.com/video-files/8716791/8716791-uhd_3840_2160_25fps.mp4",
-    poster: "https://images.pexels.com/videos/8716791/pexels-photo-8716791.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    source: "https://www.pexels.com/video/people-talking-together-8716791/"
-  },
-  {
-    id: "business-handshake",
-    eyebrow: "DUNES AFTERWORK · PARTENAIRES",
-    video: "https://videos.pexels.com/video-files/7659711/7659711-uhd_2160_3840_25fps.mp4",
-    poster: "https://images.pexels.com/videos/8716791/pexels-photo-8716791.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    source: "https://www.pexels.com/video/people-shaking-hands-7659711/"
+    video: "https://videos.pexels.com/video-files/6767260/6767260-uhd_2732_1440_25fps.mp4",
+    poster: "https://images.pexels.com/videos/6767260/pexels-photo-6767260.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    source: "https://www.pexels.com/video/women-playing-basketball-6767260/"
   },
   {
     id: "business-conference",
-    eyebrow: "DUNES · RÉSEAU PROFESSIONNEL",
-    video: "https://videos.pexels.com/video-files/8716785/8716785-uhd_3840_2160_25fps.mp4",
-    poster: "https://images.pexels.com/videos/8716785/pexels-photo-8716785.jpeg?auto=compress&cs=tinysrgb&w=1800",
-    source: "https://www.pexels.com/video/people-talking-at-a-business-conference-8716785/"
+    eyebrow: "DUNES · CONFÉRENCE",
+    video: "https://videos.pexels.com/video-files/8716577/8716577-uhd_2560_1440_25fps.mp4",
+    poster: "https://images.pexels.com/videos/8716577/pexels-photo-8716577.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    source: "https://www.pexels.com/video/person-presenting-at-a-conference-8716577/"
   }
 ];
 
@@ -84,7 +42,8 @@ const serviceOptions = [
   {
     title: "DUNES Fitness",
     icon: Dumbbell,
-    image: "https://images.pexels.com/videos/5390845/pexels-photo-5390845.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    image: "https://images.pexels.com/videos/35585667/pexels-photo-35585667.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/35585667/15079739_1920_1080_30fps.mp4",
     intro: "Bouger, se retrouver et partager une activité.",
     detail: "La brochure entreprise décrit deux cours par semaine et par collaborateur. Les créneaux indiqués sont 10 h 45–11 h 30, 12 h 30–13 h 30 et 18 h–19 h, annoncés comme proposés chaque jour. Les disponibilités actuelles sont à confirmer.",
     tag: "Mouvement"
@@ -92,7 +51,8 @@ const serviceOptions = [
   {
     title: "Basketball & entraînement",
     icon: CircleDot,
-    image: "https://images.pexels.com/videos/8337139/action-energy-adolescent-athlete-backboard-8337139.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    image: "https://images.pexels.com/videos/10341419/pexels-photo-10341419.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/10341419/10341419-uhd_2732_1440_25fps.mp4",
     intro: "Un terrain pour apprendre le jeu et progresser.",
     detail: "Le basketball et l’entraînement font partie des activités mises en avant par DUNES. Les modalités, les âges accueillis, les encadrants et les places disponibles ne sont pas précisés dans les documents : parlons de votre besoin.",
     tag: "Basketball"
@@ -100,7 +60,8 @@ const serviceOptions = [
   {
     title: "Afterworks & rencontres",
     icon: Users,
-    image: "https://images.pexels.com/videos/8716791/pexels-photo-8716791.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    image: "https://images.pexels.com/videos/8716582/pexels-photo-8716582.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/8716582/8716582-uhd_2560_1440_25fps.mp4",
     intro: "Des rendez-vous pour faire vivre le réseau local.",
     detail: "L’offre entreprise présentée prévoit trois afterworks supplémentaires après la soirée de lancement, entre janvier et juin 2027. Coppélia Événement est citée comme partenaire. Le calendrier futur reste à confirmer.",
     tag: "Réseau"
@@ -108,7 +69,8 @@ const serviceOptions = [
   {
     title: "Formations avec RYZE Institute",
     icon: Mic2,
-    image: "https://images.pexels.com/videos/7534860/agenda-at-work-brainstorm-brainstorming-7534860.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    image: "https://images.pexels.com/videos/9034405/pexels-photo-9034405.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/9034405/9034405-uhd_2560_1440_24fps.mp4",
     intro: "Faire grandir les compétences de votre équipe.",
     detail: "Les thèmes présentés sont l’intelligence artificielle, la communication et la cohésion, la prise de parole en public, l’anglais professionnel et le bien-être physique au travail. La brochure précise que les formations sont proposées séparément de l’abonnement.",
     tag: "Compétences"
@@ -116,7 +78,8 @@ const serviceOptions = [
   {
     title: "Location de salle",
     icon: Sparkles,
-    image: "https://images.pexels.com/videos/8716999/pexels-photo-8716999.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    image: "https://images.pexels.com/videos/8716780/pexels-photo-8716780.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/8716780/8716780-uhd_2560_1440_25fps.mp4",
     intro: "Un espace à découvrir pour vos temps collectifs.",
     detail: "La location de salle figure parmi les offres à découvrir. Les capacités, équipements, tarifs et conditions ne sont pas détaillés dans le contexte disponible ; contactez DUNES pour décrire votre projet.",
     tag: "Événements"
@@ -124,7 +87,8 @@ const serviceOptions = [
   {
     title: "Gym privative & bien-être",
     icon: Dumbbell,
-    image: "https://images.pexels.com/videos/43731/43731-436797210_tiny.jpg?auto=compress&cs=tinysrgb&w=1000",
+    image: "https://images.pexels.com/videos/3209241/free-video-3209241.jpg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/3209241/3209241-uhd_2560_1440_25fps.mp4",
     intro: "Un cadre pour prendre soin de l’énergie collective.",
     detail: "La brochure invite également à découvrir la salle de sport privative. Les modalités d’accès, les créneaux et les formules ne sont pas indiqués ; ils sont à valider directement avec l’équipe.",
     tag: "Bien-être"
@@ -173,26 +137,26 @@ const eventCards = [
   {
     title: "Défilé & talents",
     text: "Le programme du 6 novembre 2026 associait défilé de mode, artistes et rencontres. Cet événement passé illustre un format, pas une date à venir.",
-    image: "https://images.pexels.com/videos/34366735/pexels-photo-34366735.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    source: "https://www.pexels.com/video/traditional-fashion-show-on-vibrant-stage-34366735/"
+    image: "https://images.pexels.com/videos/9511253/pexels-photo-9511253.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/9511253/9511253-uhd_2732_1440_25fps.mp4"
   },
   {
     title: "Danse & expressions",
     text: "Des formats de spectacle ou de danse peuvent inspirer vos projets d’animation. La programmation DUNES et les prochaines dates sont à confirmer.",
-    image: "https://images.pexels.com/videos/9168356/pexels-photo-9168356.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    source: "https://www.pexels.com/search/videos/dance/"
+    image: "https://images.pexels.com/videos/26590492/pexels-photo-26590492.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/26590492/11967101_1920_1080_30fps.mp4"
   },
   {
     title: "Afterworks & réseau",
     text: "La proposition entreprise prévoit trois rendez-vous supplémentaires après le lancement, entre janvier et juin 2027. Le programme reste à confirmer.",
-    image: "https://images.pexels.com/videos/8716797/pexels-photo-8716797.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    source: "https://www.pexels.com/video/people-eating-on-the-table-8716797/"
+    image: "https://images.pexels.com/videos/17017674/audience-business-conference-presentation-public-speaking-17017674.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/17017674/17017674-hd_1920_1080_60fps.mp4"
   },
   {
     title: "Tournois & animations",
     text: "Basketball, animations et rencontres peuvent donner du rythme à un événement. Échangeons sur les idées et leur faisabilité.",
-    image: "https://images.pexels.com/videos/6077077/ball-balls-basketball-competing-6077077.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    source: "https://www.pexels.com/search/videos/basketball/"
+    image: "https://images.pexels.com/videos/6767262/pexels-photo-6767262.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    video: "https://videos.pexels.com/video-files/6767262/6767262-uhd_2732_1440_25fps.mp4"
   }
 ];
 
@@ -304,7 +268,7 @@ function Hero() {
           <video
             key={slide.id}
             ref={videoRef}
-            className="hero__video"
+            className={`hero__video${slide.id === "fashion-runway" ? " hero__video--cover" : ""}`}
             autoPlay
             muted
             playsInline
@@ -327,7 +291,7 @@ function Hero() {
             <source src={slide.video} type="video/mp4" />
           </video>
         ) : (
-          <img className="hero__poster" src={slide.poster} alt="" />
+          <img className={`hero__poster${slide.id === "fashion-runway" ? " hero__poster--cover" : ""}`} src={slide.poster} alt="" />
         )}
         <div className="hero__scrim" />
         <div className="hero__copy">
@@ -392,6 +356,88 @@ function ValueSection() {
   );
 }
 
+function useVisibleMedia() {
+  const containerRef = useRef<HTMLSpanElement>(null);
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { threshold: 0.1 });
+    observer.observe(container);
+    return () => observer.disconnect();
+  }, []);
+  return { containerRef, visible };
+}
+
+function EventVideo({ image, video, title }: { image: string; video: string; title: string }) {
+  const { containerRef, visible } = useVisibleMedia();
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [failed, setFailed] = useState(false);
+  const [paused, setPaused] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+  useEffect(() => {
+    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const handleChange = (event: MediaQueryListEvent) => {
+      if (event.matches) {
+        videoRef.current?.pause();
+        setPaused(true);
+      }
+    };
+    motionPreference.addEventListener("change", handleChange);
+    return () => motionPreference.removeEventListener("change", handleChange);
+  }, []);
+
+  return (
+    <span className="event-card__visual" ref={containerRef}>
+      {visible && !failed ? (
+        <video
+          ref={videoRef}
+          src={video}
+          poster={image}
+          autoPlay={!paused}
+          muted
+          playsInline
+          loop
+          controls
+          preload="metadata"
+          aria-label={`Vidéo : ${title}`}
+          onPlay={() => setPaused(false)}
+          onPause={() => setPaused(true)}
+          onError={(event) => {
+            console.error("The DUNES event video could not be loaded.", video, event.currentTarget.error);
+            setFailed(true);
+          }}
+        />
+      ) : <img src={image} alt="" loading="lazy" />}
+    </span>
+  );
+}
+
+function ServiceVideo({ image, video, enabled }: { image: string; video: string; enabled: boolean }) {
+  const { containerRef, visible } = useVisibleMedia();
+  const [failed, setFailed] = useState(false);
+  return (
+    <span className="flip-card__visual" ref={containerRef}>
+      {enabled && visible && !failed ? (
+        <video
+          src={video}
+          poster={image}
+          autoPlay
+          muted
+          playsInline
+          loop
+          preload="metadata"
+          aria-hidden="true"
+          onError={(event) => {
+            console.error("The DUNES service video could not be loaded.", video, event.currentTarget.error);
+            setFailed(true);
+          }}
+        />
+      ) : <img src={image} alt="" loading="lazy" />}
+    </span>
+  );
+}
+
 function EventSection() {
   return (
     <section className="section section--dark" id="evenements">
@@ -405,11 +451,10 @@ function EventSection() {
         <div className="event-grid">
           {eventCards.map((item, index) => (
             <article className="event-card" key={item.title}>
-              <a className="event-card__image" href={item.source} target="_blank" rel="noreferrer" aria-label={`Voir la source vidéo pour ${item.title}`}>
-                <img src={item.image} alt="" loading="lazy" />
+              <div className="event-card__image">
+                <EventVideo image={item.image} video={item.video} title={item.title} />
                 <span className="event-card__number">0{index + 1}</span>
-                <span className="event-card__play" aria-hidden="true"><ArrowUpRight size={18} /></span>
-              </a>
+              </div>
               <div className="event-card__body"><h3>{item.title}</h3><p>{item.text}</p><a href="#rejoindre">En savoir plus <ArrowRight size={14} /></a></div>
             </article>
           ))}
@@ -442,6 +487,15 @@ function EventSection() {
 
 function ServicesSection() {
   const [flipped, setFlipped] = useState<string | null>(null);
+  const [videosPaused, setVideosPaused] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  useEffect(() => {
+    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const handleChange = (event: MediaQueryListEvent) => {
+      if (event.matches) setVideosPaused(true);
+    };
+    motionPreference.addEventListener("change", handleChange);
+    return () => motionPreference.removeEventListener("change", handleChange);
+  }, []);
   return (
     <section className="section section--ivory" id="services">
       <div className="container">
@@ -450,14 +504,17 @@ function ServicesSection() {
           title="Les autres offres DUNES."
           text="Survolez ou sélectionnez une carte pour en savoir plus. Les détails et conditions qui ne figurent pas dans les documents sont à confirmer auprès de l’équipe."
         />
+        <button className="service-grid__motion" type="button" onClick={() => setVideosPaused((paused) => !paused)}>
+          {videosPaused ? "Lire les aperçus vidéo" : "Mettre en pause les aperçus vidéo"}
+        </button>
         <div className="service-grid">
-          {serviceOptions.map(({ title, icon: Icon, image, intro, detail, tag }) => {
+          {serviceOptions.map(({ title, icon: Icon, image, video, intro, detail, tag }) => {
             const isFlipped = flipped === title;
             return (
               <article className={`flip-card ${isFlipped ? "flip-card--flipped" : ""}`} key={title} onMouseLeave={() => setFlipped(null)}>
                 <div className="flip-card__inner">
                   <div className="flip-card__face flip-card__front">
-                    <img src={image} alt="" loading="lazy" />
+                    <ServiceVideo image={image} video={video} enabled={!videosPaused && !isFlipped} />
                     <div className="flip-card__shade" />
                     <span className="service-tag">{tag}</span>
                     <div className="flip-card__front-copy"><span className="service-icon"><Icon size={19} /></span><h3>{title}</h3><p>{intro}</p></div>
